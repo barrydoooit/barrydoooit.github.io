@@ -1,11 +1,11 @@
 {
   "username": "barrydoooit",
-  "from": "2026-11-10T18:10:40.645Z",
-  "to": "2026-12-10T18:10:40.645Z",
-  "commitCountLast30Days": 173,
-  "publicCommitCountLast30Days": 7,
-  "privateCommitCountLast30Days": 166,
-  "generatedAt": "2026-12-10T18:11:11.298Z",
+  "from": "2026-11-11T19:33:21.893Z",
+  "to": "2026-12-11T19:33:21.893Z",
+  "commitCountLast30Days": 150,
+  "publicCommitCountLast30Days": 6,
+  "privateCommitCountLast30Days": 144,
+  "generatedAt": "2026-12-11T19:33:48.714Z",
   "source": "github-rest-all-branches",
   "repositoryCount": 32,
   "branchCount": 62,
@@ -15,12 +15,6 @@
       "isPrivate": false,
       "url": "https://github.com/barrydoooit/pykinectskel2",
       "commitCount": 6
-    },
-    {
-      "nameWithOwner": "barrydoooit/tower-zeta6-usermanual",
-      "isPrivate": false,
-      "url": "https://github.com/barrydoooit/tower-zeta6-usermanual",
-      "commitCount": 1
     }
   ]
 }
